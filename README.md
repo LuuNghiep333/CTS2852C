@@ -1,5 +1,5 @@
 # Project Requirements
-
+1. Create 2 functional websites using JavaScript. Be creative with your website's visual appeal and purpose
 
 # Note for Project "Dino Game"
 The JavaScript code contained in the dinoGame folder (including files in the Settings folder) can only function when users activate the Live Server extension provided by Visual Studio Code. If users expect to open dinoGame.html locally, it will load the HTML and CSS files only.
